@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "csv": {
+      "enabled": true,
+      "file_path": "data/source/encuestas.csv",
+      "encoding": "utf-8"
+    },
+    "database": {
+      "enabled": true,
+      "connection_string": "sqlite:///data/source/reviews.db",
+      "table_name": "reviews"
+    },
+    "api": {
+      "enabled": true,
+      "base_url": "https://jsonplaceholder.typicode.com",
+      "endpoint": "/comments",
+      "timeout": 30
+    }
+  },
+  "staging": {
+    "output_path": "data/staging"
+  },
+  "logging": {
+    "log_path": "logs/etl.log",
+    "level": "INFO"
+  },
+  "schedule": {
+    "interval_minutes": 60
+  }
+}

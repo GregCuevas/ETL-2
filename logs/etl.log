@@ -1,0 +1,27 @@
+2025-11-07 17:57:28 - ETL_Logger - INFO - ✅ Inicializados 3 extractores
+2025-11-07 17:57:28 - ETL_Logger - INFO - ============================================================
+2025-11-07 17:57:28 - ETL_Logger - INFO - 🚀 INICIANDO PROCESO ETL
+2025-11-07 17:57:28 - ETL_Logger - INFO - Timestamp: 2025-11-07 17:57:28
+2025-11-07 17:57:28 - ETL_Logger - INFO - ============================================================
+2025-11-07 17:57:28 - ETL_Logger - INFO - 
+📥 Extrayendo de: CSV
+2025-11-07 17:57:28 - ETL_Logger - INFO - Iniciando extracción de CSV: data/source/encuestas.csv
+2025-11-07 17:57:28 - ETL_Logger - ERROR - Archivo CSV no encontrado: data/source/encuestas.csv
+2025-11-07 17:57:28 - ETL_Logger - WARNING - ⚠️ No se extrajeron datos de CSV
+2025-11-07 17:57:28 - ETL_Logger - INFO - 
+📥 Extrayendo de: Database
+2025-11-07 17:57:28 - ETL_Logger - INFO - Iniciando extracción de BD: tabla reviews
+2025-11-07 17:57:28 - ETL_Logger - INFO - DatabaseExtractor: Se extrajeron 10 registros
+2025-11-07 17:57:28 - ETL_Logger - INFO - ✅ BD extraída exitosamente: 10 registros
+2025-11-07 17:57:28 - ETL_Logger - INFO - ✅ Datos guardados en staging: database_20251107_175728.json (2.30 KB)
+2025-11-07 17:57:28 - ETL_Logger - INFO - 📊 Database: 10 registros extraídos
+2025-11-07 17:57:28 - ETL_Logger - INFO - 
+📥 Extrayendo de: API
+2025-11-07 17:57:28 - ETL_Logger - INFO - Iniciando extracción de API: https://jsonplaceholder.typicode.com/comments
+2025-11-07 17:57:29 - ETL_Logger - INFO - ApiExtractor: Se extrajeron 10 registros
+2025-11-07 17:57:29 - ETL_Logger - INFO - ✅ API extraída exitosamente: 10 registros
+2025-11-07 17:57:29 - ETL_Logger - INFO - ✅ Datos guardados en staging: api_20251107_175729.json (3.35 KB)
+2025-11-07 17:57:29 - ETL_Logger - INFO - 📊 API: 10 registros extraídos
+2025-11-07 17:57:29 - ETL_Logger - INFO - ============================================================
+2025-11-07 17:57:29 - ETL_Logger - INFO - ✅ COMPLETADO - Duración: 1.00 segundos
+2025-11-07 17:57:29 - ETL_Logger - INFO - ============================================================

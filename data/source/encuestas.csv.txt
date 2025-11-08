@@ -1,0 +1,11 @@
+id,fecha,cliente,producto,calificacion,comentario,departamento
+1,2024-01-15,Juan Perez,Laptop Dell XPS,5,Excelente producto muy rapido,Tecnologia
+2,2024-01-16,Maria Garcia,Mouse Logitech,4,Buen producto pero caro,Accesorios
+3,2024-01-17,Carlos Rodriguez,Teclado Mecanico,5,Increible calidad de construccion,Accesorios
+4,2024-01-18,Ana Martinez,Monitor Samsung,3,Regular la resolucion esperaba mas,Tecnologia
+5,2024-01-19,Luis Fernandez,Webcam Logitech,4,Buena calidad de imagen,Accesorios
+6,2024-01-20,Sofia Lopez,Laptop HP Pavilion,2,Problemas de calentamiento,Tecnologia
+7,2024-01-21,Diego Santos,Audifonos Sony,5,Sonido espectacular,Audio
+8,2024-01-22,Laura Diaz,Mouse Pad,3,Tamano pequeno,Accesorios
+9,2024-01-23,Miguel Torres,SSD Samsung,5,Velocidad impresionante,Almacenamiento
+10,2024-01-24,Carmen Ruiz,Cable HDMI,4,Buena calidad de video,Accesorios
